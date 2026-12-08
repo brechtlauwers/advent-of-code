@@ -19,7 +19,7 @@ def get_letter(i):
     after_seed_i = i - len(seed)
     step_N = math.ceil((-1 + math.sqrt(1 + 8 * after_seed_i)) / 2)
     max_N_i = ((step_N * step_N + step_N) / 2) + len(seed)
-    new_i = (max_N_i + 1) - i + (step_N - 1)
+    new_i = max_N_i - i + step_N
 
     return get_letter(int(new_i))
 
